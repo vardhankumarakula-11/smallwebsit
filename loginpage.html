@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    .page{
+        border: 2px solid black;
+        width: 300px;
+        justify-content: center;
+        margin: auto;
+        margin-top: 90px;
+        align-items: center;
+        padding: 50px;
+        background: rgb(192, 213, 226);
+        border-radius: 15px;
+    }
+    input{
+        width: 240px;
+        height: 30px;
+        border-radius: 20px;
+        background-color: rgb(240, 245, 247);
+    }
+    #b1{
+        border-radius: 50px;
+        background-color: rgb(195, 170, 170);
+        color: white;
+        width: 100px;
+        height: 30px;
+    }
+    .p{
+        display: flex;
+        justify-content: space-around;
+        font-size: smaller;
+    }
+    i{
+        font-size:100px;
+        color: skyblue;
+        /* margin-top: 110px; */
+        background-color:rgb(235, 244, 235);
+        border-radius: 50%;
+    }
+
+</style>
+<body style="background: linear-gradient(to right , rgb(208, 188, 218),white,rgb(184, 225, 218));">
+    
+    <div class="page">
+    <center><i class="fa-solid fa-arrow-right-to-bracket"></i></center>
+    <center><h1 style="color: rgb(22, 49, 123);"> Log-in Page </h1>
+    <input id="name" type="text" placeholder="Name"><br><br>
+    <input id="pass" type="text" placeholder="Password"><br>
+    <div class="p">
+    <p>Remember me </p>
+    <p><a href="">Forgot Password ?</a></p>
+    </div><br>
+    <button id="b1" onclick="btn()" >log-in</button><br><br>
+    <h3 style="color: rgb(1, 4, 15); display: inline;"> New To Website ? </h3><span ><button style="background-color: rgb(40, 87, 216); color: white; border-radius: 50px;" onclick="sbtn()">Sign-Up</button></span>
+    </center>
+    </div>
+    <script src="./loginpage.js"></script>
+</body>
+</html> 

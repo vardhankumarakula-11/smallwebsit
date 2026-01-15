@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    .page{
+        border: 2px solid black;
+        width: 300px;
+        justify-content: center;
+        margin: auto;
+        margin-top: 90px;
+        align-items: center;
+        padding: 50px;
+        background: rgb(226, 192, 199);
+        border-radius: 15px;
+    }
+    input{
+        width: 240px;
+        height: 30px;
+        border-radius: 20px;
+        background-color: rgb(240, 245, 247);
+    }
+    #b1{
+        border-radius: 50px;
+        background-color: rgb(170, 195, 179);
+        color: white;
+        width: 100px;
+        height: 30px;
+    }
+
+    i{
+        font-size:100px;
+        color: skyblue;
+        background-color:rgb(235, 244, 235);
+        border-radius: 50%;
+    }
+
+</style>
+<body style="background: linear-gradient(to right , rgb(217, 81, 108),rgb(193, 141, 141),rgb(201, 123, 81));">
+    
+    <div class="page">
+    <center><i class="fa-solid fa-user"></i></center>
+    <center><h1 style="color: rgb(22, 49, 123);"> Sign-In Page </h1>
+    <input id="name" type="text" placeholder="Name"><br><br>
+    <input id="pass" type="text" placeholder="Password"><br><br>
+
+    <button id="b1" onclick="btn()" >Sign-In</button><br><br>
+    <h3 style="color: rgb(1, 4, 15); display: inline;"> Already Have Account ? </h3><span ><button style="background-color: rgb(40, 87, 216); color: white; border-radius: 50px;" onclick="lbtn()">Log-In</button></span>
+    </center>
+    </div>
+    <script src="./signinpage.js"></script>
+</body>
+</html> 

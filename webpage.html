@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #nav {
+            color: rgb(245, 240, 240);
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(67, 67, 160);
+            border-radius: 10px;
+            position: sticky;
+            top: 0px;
+        }
+
+        #search {
+            width: 500px;
+            border-radius: 20px;
+            height: 30px;
+            margin-top: 22px;
+
+        }
+
+        #cont {
+            flex-wrap: wrap;
+            display: flex;
+            justify-content: center;
+        }
+
+        #card {
+            border: 2px solid white;
+            margin: 10px;
+            text-align: center;
+            padding: 20px;
+            width: 250px;
+            border-radius: 20px;
+            background-color: rgb(197, 203, 239);
+            transition: all 0.3s ease;
+            
+        }
+
+        #card:hover {
+            transform: scale(1.05);
+        }
+
+        mark {
+            padding: 3px 6px;
+        }
+
+        img {
+            height: 150px;
+            width: 200px;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 4px 6px;
+            background-color: red;
+            color: black;
+        }
+        .last{
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body style="background-color:  rgb(169, 172, 226); color: white;">
+    <div id="nav">
+        <h1> FlipKart </h1>
+        <input type="text" id="search" oninput="searchData()" placeholder="    Search Items">
+        <h1>Cart <sup> + </sup><sup id="cart"> 0</sup></h1>
+
+    </div>
+    <div id="cont">
+
+
+    </div><br><br>
+
+    <div class="last">
+        <h1> Total Bill : <span id="bill"> 0 </span></h1>
+        <h1><button style="background-color: aliceblue; border-radius: 40px;" onclick="logout()">Log-Out</button></h1>
+    </div> <br><br>
+
+    <script src="./webpage.js"></script>
+</body>
+
+</html>
